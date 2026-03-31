@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>TSRTC Bus Pass Application</title>
+</head>
+<body style="font-family: Arial, sans-serif; font-size: 13px; margin: 40px; background-color: #fcfcfc;">
+
+    <!-- Headings -->
+    <h2 style="text-align: center; margin-bottom: 5px;">TELANGANA STATE ROAD TRANSPORT CORPORATION</h2>
+    <h3 style="text-align: center; text-decoration: underline; margin-top: 0; color: #333;">General Bus Pass Application</h3>
+
+    <form>
+        <!-- Section 1: Applicant Details -->
+        <fieldset style="border: 1px solid #ccc; padding: 15px; margin-bottom: 20px; background: white;">
+            <legend><b>Applicant Details</b></legend>
+            <table width="100%" cellpadding="5">
+                <tr>
+                    <td width="15%">Name <span style="color:red">*</span></td>
+                    <td width="35%"><input type="text" style="width: 250px;"></td>
+                    <td width="20%">Father's / Guardian's Name <span style="color:red">*</span></td>
+                    <td width="30%"><input type="text" style="width: 250px;"></td>
+                </tr>
+                <tr>
+                    <td>Date of Birth <span style="color:red">*</span></td>
+                    <td><input type="date" style="width: 150px;"></td>
+                    <td>Gender <span style="color:red">*</span></td>
+                    <td>
+                        <input type="radio" name="g"> Female 
+                        <input type="radio" name="g"> Male
+                    </td>
+                </tr>
+                <tr>
+                    <td>Age As on</td>
+                    <td>
+                        <input type="text" placeholder="Y" style="width: 40px; text-align: center;">
+                        <input type="text" placeholder="M" style="width: 40px; text-align: center;">
+                        <input type="text" placeholder="D" style="width: 40px; text-align: center;">
+                    </td>
+                    <td>Aadhaar No</td>
+                    <td><input type="text" style="width: 250px;"></td>
+                </tr>
+                <tr>
+                    <td>WhatsApp No <span style="color:red">*</span></td>
+                    <td><input type="text" style="width: 250px;"></td>
+                    <td>E-mail Id <span style="color:red">*</span></td>
+                    <td><input type="email" style="width: 250px;"></td>
+                </tr>
+                <tr>
+                    <td>Photo <span style="color:red">*</span></td>
+                    <td colspan="3"><input type="file"></td>
+                </tr>
+            </table>
+        </fieldset>
+
+        <!-- Section 2: Residential Address Details -->
+        <fieldset style="border: 1px solid #ccc; padding: 15px; margin-bottom: 20px; background: white;">
+            <legend><b>Residential Address Details</b></legend>
+            <table width="100%" cellpadding="5">
+                <tr>
+                    <td width="15%">Applicant's Address <span style="color:red">*</span></td>
+                    <td width="35%"><textarea style="width: 250px; height: 50px;"></textarea></td>
+                    <td width="20%">District <span style="color:red">*</span></td>
+                    <td width="30%">
+                        <select style="width: 150px;">
+                            <option value="">---select---</option>
+                            <option>Hyderabad</option>
+                            <option>Rangareddy</option>
+                            <option>Medchal-Malkajgiri</option>
+                            <option>Warangal</option>
+                            <option>Nizamabad</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Mandal <span style="color:red">*</span></td>
+                    <td>
+                        <select style="width: 150px;">
+                            <option value="">---select---</option>
+                            <option>Amberpet</option>
+                            <option>Asif Nagar</option>
+                            <option>Bahadurpura</option>
+                            <option>Khairatabad</option>
+                            <option>Secunderabad</option>
+                            <option>Uppal</option>
+                        </select>
+                    </td>
+                    <td>Village <span style="color:red">*</span></td>
+                    <td>
+                        <select style="width: 150px;">
+                            <option value="">---select---</option>
+                            <option>Madhapur</option>
+                            <option>Kukatpally</option>
+                            <option>Banjara Hills</option>
+                            <option>Tarnaka</option>
+                            <option>Miyapur</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Pincode <span style="color:red">*</span></td>
+                    <td colspan="3"><input type="text" style="width: 150px;"></td>
+                </tr>
+            </table>
+        </fieldset>
+
+        <!-- Section 3: Pass Type Details -->
+        <fieldset style="border: 1px solid #ccc; padding: 15px; margin-bottom: 20px; background: white;">
+            <legend><b>Pass Type Details</b></legend>
+            <table width="100%" cellpadding="5">
+                <tr>
+                    <td width="15%">City <span style="color:red">*</span></td>
+                    <td>
+                        <select style="width: 200px;">
+                            <option value="">---select---</option>
+                            <option>Hyderabad</option>
+                            <option>Warangal</option>
+                            <option>Karimnagar</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Pass Type <span style="color:red">*</span></td>
+                    <td>
+                        <select style="width: 200px;">
+                            <option value="">---select---</option>
+                            <option>General Pass</option>
+                            <option>Student Pass</option>
+                            <option>Monthly Pass</option>
+                        </select>
+                    </td>
+                </tr>
+            </table>
+        </fieldset>
+
+        <!-- Section 4: Mode of Payment & Pass Collection -->
+        <fieldset style="border: 1px solid #ccc; padding: 15px; margin-bottom: 20px; background: white;">
+            <legend><b>Mode of Payment & Pass Collection</b></legend>
+            <table width="100%" cellpadding="5">
+                <tr>
+                    <td width="20%">Payment Mode <span style="color:red">*</span></td>
+                    <td>
+                        <select style="width: 250px;">
+                            <option value="">Select payment Mode</option>
+                            <option>Online</option>
+                            <option>Offline</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Pass Delivery Mode <span style="color:red">*</span></td>
+                    <td>
+                        <select style="width: 250px;">
+                            <option value="">select pass Delivery Mode</option>
+                            <option>At Counter</option>
+                            <option>Home Delivery</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Center to Collect Pass <span style="color:red">*</span></td>
+                    <td>
+                        <select style="width: 250px;">
+                            <option value="">---select---</option>
+                            <option>Hyderabad Bus Station (MGBS)</option>
+                            <option>Secunderabad Depot</option>
+                            <option>Koti Bus Station</option>
+                        </select>
+                    </td>
+                </tr>
+            </table>
+        </fieldset>
+
+        <!-- Captcha and Submit -->
+        <div style="text-align: center; margin-top: 30px; padding-bottom: 50px;">
+            <div style="display: inline-block; background: #e9d99c; padding: 5px 20px; border: 1px solid #999; margin-bottom: 10px;">
+                <span style="font-family: 'Times New Roman', serif; font-size: 26px; font-style: italic; font-weight: bold; letter-spacing: 3px;">qGPhJD</span>
+            </div>
+            <br>
+            <input type="text" placeholder="Enter Captcha" style="width: 200px; padding: 5px; margin-bottom: 15px; text-align: center;">
+            <br>
+            <button type="submit" style="padding: 7px 30px; font-weight: bold; cursor: pointer; background: #eee; border: 1px solid #999;">Submit</button>
+        </div>
+    </form>
+
+</body>
+</html>
